@@ -1,0 +1,32 @@
+
+.about {
+  min-height: calc(100vh - 70px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+  box-sizing: border-box;
+  background-color: #f3eaff;
+  color: #54258f;
+}
+
+.about h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #54258f;
+}
+
+.about h3 {
+  font-size: 22px;
+  margin-top: 20px;
+  margin-bottom: 12px;
+  color: #54258f;
+}
+
+.about p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #54258f;
+}

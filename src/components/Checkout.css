@@ -1,0 +1,148 @@
+
+.checkout {
+  min-height: 100vh;
+  padding: 50px 20px;
+  background-color: #f3eaff;
+  color: #54258f;
+  text-align: center;
+}
+
+.checkout h2 {
+  font-size: 36px;
+  margin-bottom: 30px;
+}
+
+.order-summary {
+  max-width: 550px;
+  margin: 0 auto 30px;
+  padding: 25px;
+  background-color: white;
+  border-radius: 12px;
+  text-align: left;
+  box-shadow: 0 4px 12px rgba(84, 37, 143, 0.1);
+}
+
+.order-summary h3 {
+  margin-bottom: 20px;
+  color: #54258f;
+}
+
+.summary-item {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  border-bottom: 1px solid #e5d5f5;
+  padding: 15px 0;
+}
+
+.checkout-image {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.summary-info {
+  flex: 1;
+}
+
+.summary-info h4 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.summary-info p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+.summary-subtotal {
+  font-weight: bold;
+}
+
+.checkout-total {
+  text-align: right;
+  margin-top: 20px;
+}
+
+.checkout form {
+  max-width: 500px;
+  margin: auto;
+  padding: 30px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(84, 37, 143, 0.1);
+  text-align: left;
+}
+
+.checkout form h3 {
+  margin-bottom: 18px;
+  color: #54258f;
+}
+
+.checkout input,
+.checkout textarea,
+.checkout select {
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 18px;
+  border: 1px solid #d8c3f5;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+.checkout input:focus,
+.checkout textarea:focus,
+.checkout select:focus {
+  border-color: #6c3bbf;
+  box-shadow: 0 0 5px rgba(108, 59, 191, 0.2);
+}
+
+.checkout textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.checkout form button {
+  width: 100%;
+  padding: 14px;
+  background-color: #6c3bbf;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.checkout form button:hover {
+  background-color: #54258f;
+}
+
+.checkout form button:disabled {
+  background-color: #aaa;
+  cursor: not-allowed;
+}
+
+.success-message {
+  margin: 25px auto;
+  color: #278342;
+  text-align: center;
+}
+
+@media (max-width: 500px) {
+  .summary-item {
+    gap: 12px;
+  }
+
+  .checkout-image {
+    width: 75px;
+    height: 75px;
+  }
+
+  .order-summary {
+    padding: 15px;
+  }
+}
