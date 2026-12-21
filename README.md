@@ -1,16 +1,65 @@
-# React + Vite
+# 💜 Purple Store
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern and responsive e-commerce website built with React and Vite.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- 🛍️ Browse a collection of products
+- 🔍 Search products by name
+- 🗂️ Filter products by category
+- 📦 View detailed product information
+- 🛒 Add products to cart
+- ➕ Update product quantities
+- ❌ Remove products from cart
+- 💳 Checkout page
+- 📱 Responsive design
+- 💜 Beautiful purple-themed UI
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- React Router
+- Vite
 
-## Expanding the Oxlint configuration
+## 🚀 Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Clone the repository:
+
+```bash
+git clone https://github.com/unzilaimaduddin/purple-store.git
+```
+
+Go to the project folder:
+
+```bash
+cd purple-store
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## 📁 Project Purpose
+
+This project was created for React practice to improve frontend development skills and understand e-commerce functionality.
+
+## 👩‍💻 Developer
+
+**Unzila Imaduddin**
+
+GitHub: [@unzilaimaduddin](https://github.com/unzilaimaduddin)
+
+## 💜 Thank You
+
+Thank you for visiting Purple Store!
