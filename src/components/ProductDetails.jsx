@@ -1,7 +1,7 @@
 
 import React, { useState } from 'react'
 import { useParams, Link } from 'react-router-dom'
-import products from './productsData.js'
+import products from './ProductsData.js'
 import './ProductDetails.css'
 
 function ProductDetails({ cart, setCart }) {
