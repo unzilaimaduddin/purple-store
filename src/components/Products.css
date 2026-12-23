@@ -24,7 +24,7 @@
 
 .product-container {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 25px;
 }
 
@@ -38,7 +38,7 @@
 }
 
 .product-card:hover {
-  transform: translateY(-8px);
+  transform: translateY(-5px);
   box-shadow: 0 8px 20px rgba(84, 37, 143, 0.2);
 }
 
@@ -104,26 +104,26 @@
 
 .category-filter {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 10px;
   width: 100%;
-  margin: 20px 0 25px;
+  margin: 20px 0 30px;
 }
 
 .category-filter button {
   width: 100%;
-  padding: 10px 5px;
-  font-size: 12px;
-  white-space: nowrap;
+  padding: 12px 8px;
+  font-size: 13px;
+  background-color: transparent;
+  color: #54258f;
   border: 1px solid #6c3bbf;
-  border-radius: 6px;
+  border-radius: 7px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: 0.3s;
 }
 
-.category-filter button:hover {
-  background-color: #6c3bbf;
-  color: white;
-}
-
+.category-filter button:hover,
 .category-filter button.active {
   background-color: #6c3bbf;
   color: white;
@@ -137,8 +137,12 @@
   }
 
   .product-container {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 18px;
+  }
+
+  .category-filter {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
@@ -146,34 +150,30 @@
 
 @media (max-width: 550px) {
   .products {
-    padding: 35px 12px;
+    padding: 40px 15px;
   }
 
   .products h2 {
     font-size: 28px;
   }
 
-  /* Categories One Line */
+  .cart-count {
+    font-size: 14px;
+    margin-bottom: 25px;
+  }
+
+  /* Categories: Two Columns */
 
   .category-filter {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: nowrap;
-    overflow: hidden;
-    gap: 3px;
-    width: 100%;
-    padding: 5px 0 12px;
-    margin: 20px 0 25px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin: 20px 0 30px;
   }
 
   .category-filter button {
-    flex: 1 1 0;
-    min-width: 0;
-    padding: 8px 1px;
-    font-size: 9px;
-    white-space: nowrap;
-    border-radius: 6px;
+    padding: 11px 5px;
+    font-size: 12px;
+    white-space: normal;
   }
 
   /* Two Products Per Row */
@@ -201,7 +201,7 @@
   }
 
   .product-card button {
-    padding: 9px 10px;
+    padding: 9px 8px;
     font-size: 12px;
     width: 100%;
   }
@@ -215,13 +215,17 @@
 /* Small Mobile */
 
 @media (max-width: 350px) {
+  .products {
+    padding: 30px 10px;
+  }
+
   .category-filter {
-    gap: 2px;
+    gap: 7px;
   }
 
   .category-filter button {
-    font-size: 8px;
-    padding: 7px 0;
+    font-size: 11px;
+    padding: 10px 3px;
   }
 
   .product-container {
