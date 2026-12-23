@@ -141,11 +141,17 @@
     gap: 18px;
   }
 
-  .category-filter {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
+ 
+.category-filter {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
+.category-filter button:nth-child(5) {
+  grid-column: auto;
+}
+
+  
+}
 /* Mobile */
 
 @media (max-width: 550px) {
@@ -164,17 +170,40 @@
 
   /* Categories: Two Columns */
 
-  .category-filter {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 10px;
-    margin: 20px 0 30px;
-  }
+ 
+.category-filter {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  width: 100%;
+  max-width: 1050px;
+  margin: 25px auto 30px;
+}
 
-  .category-filter button {
-    padding: 11px 5px;
-    font-size: 12px;
-    white-space: normal;
-  }
+.category-filter button {
+  width: 100%;
+  padding: 12px 8px;
+  font-size: 13px;
+  background-color: transparent;
+  color: #54258f;
+  border: 1px solid #6c3bbf;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.category-filter button:hover,
+.category-filter button.active {
+  background-color: #6c3bbf;
+  color: white;
+}
+
+/* Center last 3 categories */
+
+.category-filter button:nth-child(5) {
+  grid-column: 2;
+}
+
 
   /* Two Products Per Row */
 
